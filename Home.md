@@ -1,6 +1,6 @@
-**---------------------------(DRAFT - NOT READY FOR PUBLICATION)--------------------------------------**
+**---------------------------(DRAFT - NOT READY FOR PUBLICATION)-----------------------------------**
 
-The flood warning information system API (FWIS API) enables Environment Agency partners to consume flood warning information that we publish. 
+The flood warning information system API, FWIS API for short, enables Environment Agency partners to consume flood warning information that we publish. 
 
 This wiki includes
 
