@@ -2,7 +2,9 @@
 This endpoint returns active warnings published by the Environment Agency. 
 
 # Request
-GET > INSERT PROD URL & PRE-PROD URL
+GET 
+Pre-production: TBC
+Production: TBC
 
 # Request headers
 
