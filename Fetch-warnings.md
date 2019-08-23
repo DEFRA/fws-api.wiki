@@ -15,7 +15,7 @@ GET > INSERT PROD URL & PRE-PROD URL
 # Status codes
 The following HTTP status codes may be returned, optionally with a response resource:
 
-| http Status code | Description          | What to do                                                     |
+| Status code | Description          | What to do                                                     |
 |------------------|----------------------|----------------------------------------------------------------|
 | 503              | Service unavailable  | Request help here? (who???)                                    |
 | 403              | Unauthorised  access | Check you are using the correct key. Request help here (who??) |
