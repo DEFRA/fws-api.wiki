@@ -20,7 +20,7 @@ The following HTTP status codes may be returned, optionally with a response reso
 | 503            | Service unavailable  | Request help here? (who???)                                    |
 | 403            | Unauthorised  access | Check you are using the correct key. Request help here (who??) |
 
-Examples
+# Examples
 ```` json
 {
     "warnings": [
@@ -48,8 +48,8 @@ Examples
     ]
 }
 ````
-
-The data dictionary is a set of information describing the contents, format and structure of the FWIS API
+# Data dictionary
+Information describing the contents when fetching warnings 
 
 | Element name  | Description                                                                                                                                          | Format       | Values                                                                                             |
 |---------------|------------------------------------------------------------------------------------------------------------------------------------------------------|--------------|----------------------------------------------------------------------------------------------------|
