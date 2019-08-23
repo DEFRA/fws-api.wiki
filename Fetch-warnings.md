@@ -6,8 +6,8 @@ GET > INSERT PROD URL & PRE-PROD URL
 
 # Request headers
 
-| Parameter name | Values                 | Description                                                                                           |
-|----------------|------------------------|----------------------------------------------------------------------|
+| <div style="width:290px">Parameter name</div> | Values                 | Description                                                                                           |
+|----------------|------------------------|--------------------------------------------------------------|
 | Content-Type   | application/json       | returns warnings in JSON format                                                                             |
 | Content-Type   | application/xml        | returns warnings in XML  format                                                                             |
 | x-api-key      | Request your keys here | Authenticates access to the FWIS API. We will provide separate keys for the production and test environment |
@@ -15,10 +15,10 @@ GET > INSERT PROD URL & PRE-PROD URL
 # Status codes
 The following HTTP status codes may be returned, optionally with a response resource:
 
-| Status code | Description          | What to do                                                     |
-|------------------|----------------------|----------------------------------------------------------------|
-| 503              | Service unavailable  | Request help here? (who???)                                    |
-| 403              | Unauthorised  access | Check you are using the correct key. Request help here (who??) |
+| <div style="width:290px">Status code</div>    | Description          | What to do                                                     |
+|----------------|------------------------|--------------------------------------------------------------|
+| 503            | Service unavailable  | Request help here? (who???)                                    |
+| 403            | Unauthorised  access | Check you are using the correct key. Request help here (who??) |
 
 Examples
 ```` json
