@@ -6,7 +6,7 @@ GET > INSERT PROD URL & PRE-PROD URL
 
 # Request headers
 
-| <div style="width:290px">Parameter name</div> | Values                 | Description                                                                                           |
+| Parameter name | Values                 | Description                                                                                           |
 |----------------|------------------------|--------------------------------------------------------------|
 | Content-Type   | application/json       | returns warnings in JSON format                                                                             |
 | Content-Type   | application/xml        | returns warnings in XML  format                                                                             |
@@ -15,7 +15,7 @@ GET > INSERT PROD URL & PRE-PROD URL
 # Status codes
 The following HTTP status codes may be returned, optionally with a response resource:
 
-| <div style="width:290px">Status code</div>    | Description          | What to do                                                     |
+| Status code    | Description          | What to do                                                     |
 |----------------|------------------------|--------------------------------------------------------------|
 | 503            | Service unavailable  | Request help here? (who???)                                    |
 | 403            | Unauthorised  access | Check you are using the correct key. Request help here (who??) |
