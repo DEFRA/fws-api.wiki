@@ -1,3 +1,54 @@
+# Overview
+This endpoint returns active warnings published by the Environment Agency. 
+
+# Request
+GET > INSERT PROD URL & PRE-PROD URL
+
+# Request headers
+
+| Parameter name | Values                 | Description                                                                                           |
+|----------------|------------------------|----------------------------------------------------------------------|
+| Content-Type   | application/json       | returns warnings in JSON format                                                                             |
+| Content-Type   | application/xml        | returns warnings in XML  format                                                                             |
+| x-api-key      | Request your keys here | Authenticates access to the FWIS API. We will provide separate keys for the production and test environment |
+
+# Status codes
+The following HTTP status codes may be returned, optionally with a response resource:
+
+| http Status code | Description          | What to do                                                     |
+|------------------|----------------------|----------------------------------------------------------------|
+| 503              | Service unavailable  | Request help here? (who???)                                    |
+| 403              | Unauthorised  access | Check you are using the correct key. Request help here (who??) |
+
+Examples
+```` json
+{
+    "warnings": [
+        {
+            "situation": "DS Test 2",
+            "attr": {
+                "taId": 33729,
+                "taCode": "065FWC2602",
+                "taName": "Littlehampton East Bank",
+                "taDescription": "Tidal areas of Littlehampton East Bank including Caffyn's Field, and Riverside Industrial Estate",
+                "quickDial": "316035",
+                "version": "5",
+                "state": "A",
+                "taCategory": "Flood Warning",
+                "ownerArea": "Solent and South Downs",
+                "createdDate": "2017-11-06T00:00:00.000Z",
+                "lastModifiedDate": "2018-02-21T00:00:00.000Z",
+                "situationChanged": "2019-07-23T17:15:00.000Z",
+                "severityChanged": "2019-07-23T17:14:00.000Z",
+                "timeMessageReceived": "2019-07-23T17:15:05.818Z",
+                "severityValue": "3",
+                "severity": "Severe Flood Warning"
+            }
+        }
+    ]
+}
+````
+
 The data dictionary is a set of information describing the contents, format and structure of the FWIS API
 
 | Element name  | Description                                                                                                                                          | Format       | Values                                                                                             |
