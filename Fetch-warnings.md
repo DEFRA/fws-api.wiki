@@ -34,7 +34,6 @@ The following HTTP status codes may be returned, optionally with a response reso
                 "taDescription": "Tidal areas of Littlehampton East Bank including Caffyn's Field, and Riverside Industrial Estate",
                 "quickDial": "316035",
                 "version": "5",
-                "state": "A",
                 "taCategory": "Flood Warning",
                 "ownerArea": "Solent and South Downs",
                 "createdDate": "2017-11-06T00:00:00.000Z",
@@ -85,7 +84,6 @@ If your currently consuming fwis.nfwc.ea.gov/xml the below lists the changes you
 | taDescription            | Does not feature in fwis.nfwc.ea.gov/xml                                | N/A                                  |
 | quickDial                | Does not feature in fwis.nfwc.ea.gov/xml                                | N/A                                  |
 | version                  | Does not feature in fwis.nfwc.ea.gov/xml                                | N/A                                  |
-| State                    | Does not feature in fwis.nfwc.ea.gov/xml                                | N/A                                  |
 | taCategory               | Does not feature in fwis.nfwc.ea.gov/xml                                | N/A                                  |
 | ownerArea                | N/A                                                                     | area                                 |
 | createdDate              | Does not feature in fwis.nfwc.ea.gov/xml                                | N/A                                  |
