@@ -83,7 +83,6 @@ If your currently consuming fwis.nfwc.ea.gov/xml the below lists the changes you
 | taDescription            | Does not feature in fwis.nfwc.ea.gov/xml                                | N/A                                  |
 | quickDial                | Does not feature in fwis.nfwc.ea.gov/xml                                | N/A                                  |
 | version                  | Does not feature in fwis.nfwc.ea.gov/xml                                | N/A                                  |
-| State                    | Does not feature in fwis.nfwc.ea.gov/xml                                | N/A                                  |
 | taCategory               | Does not feature in fwis.nfwc.ea.gov/xml                                | N/A                                  |
 | ownerArea                | N/A                                                                     | area                                 |
 | createdDate              | Does not feature in fwis.nfwc.ea.gov/xml                                | N/A                                  |
