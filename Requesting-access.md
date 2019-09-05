@@ -1,23 +1,23 @@
 # Requesting access
 
-**Before you submit an access request**
+Only partners providing services for the Environment Agency will be given access to the flood warnings API. All other partners should use flood warning data available on [data.gov.uk](https://environment.data.gov.uk/flood-monitoring/doc/reference#flood-warnings'data.gov.uk 'flood warnings on data.gov.uk')
 
-Only partners providing services for the Environment Agency will be given access to use the flood warnings api. All other partners should use flood warning data available on [data.gov.uk](https://environment.data.gov.uk/flood-monitoring/doc/reference#flood-warnings'data.gov.uk 'flood warnings on data.gov.uk')
+**Before you request access**
 
-When requesting access you'll need to supply the following information
+To request access you need to provide:
 
 * Organisation name
-* Contact information (name, phone number and email address of the person that will be using the api key)
-* Details of how you'll use the api
+* Contact information (name, phone number and email address of the person who will be using the API key)
+* Details of how you'll use the API
 
 **Requesting access**
 
-Send your organisation name, contact information and details of how you'll use the api to
+Send your organisation name, contact information and details of how you'll use the API to
 [floodwarningservices@environment-agency.gov.uk](mailto:floodwarningservices@environment-agency.gov.uk) 
 
 **What happens after an access request has been submitted?**
 
-We'll send the named contact a secure email address containing api keys for a test and production environment.   
+We'll send a secure email containing API keys for a test and production environment.   
 
 # Is there anything wrong with this page?
 Contact [floodwarningservices@environment-agency.gov.uk](mailto:floodwarningservices@environment-agency.gov.uk)
