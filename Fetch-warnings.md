@@ -101,11 +101,13 @@ When something goes wrong, it's likely that one of these HTTP status codes will 
 | 503         | The service is unavailable  | 
 | 403         | Unauthorised  access  | 
 
+
 **Before requesting support**
 
 * Check you're using the API key issued to you by the Environment Agency. If you don't have a key, you can [request one here](https://github.com/DEFRA/fws-api/wiki/Requesting-api-key "request flood warnings API key")
 * Check your own IT infrastructure is not at fault, including internet availability
 * Have some way of recording the incident number given to you by the Environment Agency
+
 
 When raising a support call, you'll need this information:
 
@@ -113,6 +115,7 @@ When raising a support call, you'll need this information:
 * contact name during the fault resolution process
 * contact phone number and email address that the Environment Agency can use for correspondence
 * fault codes you are seeing and/or a description of the fault, with screen shots if possible
+
 
 **Raising a support call**
 
@@ -127,9 +130,11 @@ Enquiries which have no service impact should be emailed to [floodwarningservice
 
 We aim to respond to these enquiries within 5 working days.
 
+
 **What happens after a support call has been raised?**
 
 When a fault is logged you'll be given an incident reference. You'll need this in any further communications with the Environment Agency.
+
 
 
 **Is there anything wrong with this page?**
