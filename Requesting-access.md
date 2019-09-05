@@ -10,7 +10,7 @@ To request access you need to provide:
 * contact information (name, phone number and email address) for the person who will be using the API key
 * details of how you'll use the API
 
-**Requesting access**
+**How to request access**
 
 Send your organisation name, contact information and details of how you'll use the API to
 [floodwarningservices@environment-agency.gov.uk](mailto:floodwarningservices@environment-agency.gov.uk) 
