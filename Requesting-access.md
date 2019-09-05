@@ -6,9 +6,9 @@ Only partners providing services for the Environment Agency will be given access
 
 To request access you need to provide:
 
-* Organisation name
-* Contact information (name, phone number and email address of the person who will be using the API key)
-* Details of how you'll use the API
+* organisation name
+* contact information (name, phone number and email address) for the person who will be using the API key
+* details of how you'll use the API
 
 **Requesting access**
 
