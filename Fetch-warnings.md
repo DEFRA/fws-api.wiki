@@ -2,7 +2,7 @@
 This endpoint returns active warnings published by the Environment Agency. 
 
 # GET request 
-Pre-production: https://prefws-agw.aws.defra.cloud 
+Pre-production: TBC
 Production: TBC
 
 # Request headers
