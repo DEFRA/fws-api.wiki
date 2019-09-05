@@ -87,11 +87,11 @@ If your currently consuming fwis.nfwc.ea.gov/xml the below lists the changes you
 
 Elements used in fwis.nfwc.ea.gov/xml that are not used in the FWIS API
 
-- Warningkey
-- Region
-- Fwakey
-- Rim_welsh
-- Language 
+* Warningkey
+* Region
+* Fwakey
+* Rim_welsh
+* Language 
 
 
 # Requesting support  
