@@ -1,7 +1,7 @@
 # Overview
 This endpoint returns active warnings published by the Environment Agency. 
 
-# API endpoints 
+# api endpoints 
 Test: TBC
 
 Production: TBC
@@ -12,7 +12,7 @@ Production: TBC
 |----------------|------------------------|-------------------------------------------------------------------------------------------------------------|
 | Content-Type   | application/json       | returns warnings in JSON format                                                                             |
 | Content-Type   | application/xml        | returns warnings in XML  format                                                                             |
-| x-api-key      | Request your keys here | Authenticates access to the FWIS API. We will provide separate keys for the production and test environment |
+| x-api-key      | Request your keys here | Authenticates access to the flood warnings api. We will provide separate keys for the production and test environment |
 
 # Example
 ```` json
@@ -59,7 +59,7 @@ Information describing the contents when fetching warnings
 | lastModifiedDate    | The date and time the current version of the target was last modified                                                                                | date/time (UTC) | 2017-12-06T00:00:00.000Z                                                                                                                                                                                                                                                                                                                                                   |
 | situationChanged    | The date and time the situation was changed                                                                                                          | date/time (UTC) | 2019-08-06T00:00:00.000Z                                                                                                                                                                                                                                                                                                                                                   |
 | severityChanged     | The date and time the severity was changed                                                                                                           | date/time (UTC) | 2019-08-06T00:00:00.000Z                                                                                                                                                                                                                                                                                                                                                   |
-| timeMessageReceived | The date and time the warning message was received by the API gateway                                                                                | date/time (UTC) | 2019-08-06T00:00:00.000Z                                                                                                                                                                                                                                                                                                                                                   |
+| timeMessageReceived | The date and time the warning message was received by the api gateway                                                                                | date/time (UTC) | 2019-08-06T00:00:00.000Z                                                                                                                                                                                                                                                                                                                                                   |
 | severityValue       | an int value that maps to severity                                                                                                                   | int             | 1 = flood alert, 2 = flood warning, 3 = severe flood warning, 4 = no longer in force                                                                                                                                                                                                                                                                                       |
 | severity            | a description of the flooding severity                                                                                                               | String (50)     | flood alert, flood warning, severe flood warning, no longer in force                                                                                                                                                                                                                                                                                                       |
 
@@ -67,9 +67,9 @@ Information describing the contents when fetching warnings
 # Changes from fwis.nfwc.ea.gov/xml ? 
 If your currently consuming fwis.nfwc.ea.gov/xml the below lists the changes you will need to be aware of when switching. 
 
-| Element name in FWIS API | Comments                                                                | Element used in fwis.nfwc.ea.gov/xml |
+| Element name in flood warnings api | Comments                                                                | Element used in fwis.nfwc.ea.gov/xml |
 |--------------------------|-------------------------------------------------------------------------|--------------------------------------|
-| situation                | The FWIS API publishes English language only                            | rim_english                          |
+| situation                | The flood warnings api publishes English language only                            | rim_english                          |
 | taID                     | Does not feature in fwis.nfwc.ea.gov/xml                                | N/A                                  |
 | taCode                   | N/A                                                                     | fwacode                              |
 | taName                   | N/A                                                                     | description                          |
@@ -85,7 +85,7 @@ If your currently consuming fwis.nfwc.ea.gov/xml the below lists the changes you
 | timeMessageReceived      | N/A                                                                     | timerasied                           |
 | severityValue            | The mapping to warning has changed. See the data dictionary for details | severityvalue                        |
 
-Elements used in fwis.nfwc.ea.gov/xml that are not used in the FWIS API
+Elements used in fwis.nfwc.ea.gov/xml that are not used in the flood warnings api
 
 * Warningkey
 * Region
@@ -104,7 +104,7 @@ When something goes wrong, it's most likely that one of the the following HTTP s
 
 **Before requesting support**
 
-* Check that you are using the API key issued to you by the Environment Agency. If you don't have a key, you can request one [here](https://github.com/DEFRA/fws-api/wiki/Requesting-API-key "request FWIS API key")
+* Check that you are using the api key issued to you by the Environment Agency. If you don't have a key, you can request one [here](https://github.com/DEFRA/fws-api/wiki/Requesting-api-key "request flood warnings api key")
 * Check your IT infrastructure is not at fault e.g. that your internet service is available
 * Make sure you have something to record the incident number, which the Environment Agency will issue to you
 
@@ -117,7 +117,7 @@ When raising a support call, you'll need to supply the following information, so
 
 **Raising a support call**
 
-To ensure the call is handled correctly you should state that the fault relates to the FWIS API service.
+To ensure the call is handled correctly you should state that the fault relates to the flood warnings api service.
 
 Between 08:00 and 17:30 on  weekdays, excluding bank holidays, contact the Environment Agency’s National Customer Contact Centre (NCCC) on 
 03708 506 506. This is a “log and refer” service.  The incident reference may not be provided during this call.
