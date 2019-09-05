@@ -15,9 +15,9 @@ To request access you need to provide:
 Send your organisation name, contact information and details of how you'll use the API to
 [floodwarningservices@environment-agency.gov.uk](mailto:floodwarningservices@environment-agency.gov.uk) 
 
-**What happens after an access request has been submitted?**
+**What happens next?**
 
 We'll send a secure email containing API keys for a test and production environment.   
 
-# Is there anything wrong with this page?
+### # Is there anything wrong with this page?
 Contact [floodwarningservices@environment-agency.gov.uk](mailto:floodwarningservices@environment-agency.gov.uk)
