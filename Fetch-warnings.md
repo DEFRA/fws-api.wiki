@@ -78,7 +78,7 @@ Enquiries which  have no service impact should be emailed to [floodwarningservic
 
 We aim to respond to these enquiries within 5 working days.
 
-**What happens after you've raised a support call?**
+**What happens after a support call has been raised?**
 
 After a fault is logged you will be given an incident reference which you'll need to quote in further communications with the Environment Agency.
 
