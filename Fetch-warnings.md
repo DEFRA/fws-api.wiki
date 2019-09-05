@@ -1,7 +1,7 @@
 # Overview
 This endpoint returns active warnings published by the Environment Agency. 
 
-# api endpoints 
+# Api endpoints 
 Test: TBC
 
 Production: TBC
