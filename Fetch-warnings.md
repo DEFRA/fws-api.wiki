@@ -41,47 +41,6 @@ Production: TBC
     ]
 }
 ````
-
-# Requesting support  
-When something goes wrong, it's most likely that one of the the following HTTP status codes will be returned:
-
-| Fault codes | What this means      | 
-|-------------|----------------------|
-| 503         | The service is unavailable  | 
-| 403         | Unauthorised  access  | 
-
-**Before requesting support**
-
-
-* Check that you are using the API key issued to you by the Environment Agency. If you don't have a key, you can request one [here](https://github.com/DEFRA/fws-api/wiki/Requesting-API-key "request FWIS API key")
-* Check your IT infrastructure is not at fault e.g. that your internet service is available
-* Make sure you have something to record the incident number, which the Environment Agency will issue to you
-
-When raising a support call, you'll need to supply the following information, so make sure you have this to hand
-
-* Organisation name
-* Contact name that will be the point of contact during the resolution of the fault 
-* Contact phone number and e-mail address that the Environment Agency can use for correspondence
-* Fault codes you are seeing and/or a description of the fault with screen shots if possible
-
-**Raising a support call**
-
-To ensure the call is handled correctly you should state that the fault relates to the FWIS API service.
-
-Between 08:00 and 17:30 on  weekdays, excluding bank holidays, contact the Environment Agency’s National Customer Contact Centre (NCCC) on 
-03708 506 506. This is a “log and refer” service.  The incident reference may not be provided during this call.
-
-Between 17:31 and 07.59 on weekdays and between 00.00 and 24.00 on weekends and Bank Holidays, contact our NFRS Help Desk on
-0330 303 4424. 
-
-Enquiries which  have no service impact should be emailed to [floodwarningservices@environment-agency.gov.uk](floodwarningservices@environment-agency.gov.uk)
-
-We aim to respond to these enquiries within 5 working days.
-
-**What happens after a support call has been raised?**
-
-After a fault is logged you will be given an incident reference which you'll need to quote in further communications with the Environment Agency.
-
 # Data dictionary
 Information describing the contents when fetching warnings 
 
@@ -133,6 +92,47 @@ Elements used in fwis.nfwc.ea.gov/xml that are not used in the FWIS API
 - Fwakey
 - Rim_welsh
 - Language 
+
+
+# Requesting support  
+When something goes wrong, it's most likely that one of the the following HTTP status codes will be returned:
+
+| Fault codes | What this means      | 
+|-------------|----------------------|
+| 503         | The service is unavailable  | 
+| 403         | Unauthorised  access  | 
+
+**Before requesting support**
+
+* Check that you are using the API key issued to you by the Environment Agency. If you don't have a key, you can request one [here](https://github.com/DEFRA/fws-api/wiki/Requesting-API-key "request FWIS API key")
+* Check your IT infrastructure is not at fault e.g. that your internet service is available
+* Make sure you have something to record the incident number, which the Environment Agency will issue to you
+
+When raising a support call, you'll need to supply the following information, so make sure you have this to hand
+
+* Organisation name
+* Contact name that will be the point of contact during the resolution of the fault 
+* Contact phone number and e-mail address that the Environment Agency can use for correspondence
+* Fault codes you are seeing and/or a description of the fault with screen shots if possible
+
+**Raising a support call**
+
+To ensure the call is handled correctly you should state that the fault relates to the FWIS API service.
+
+Between 08:00 and 17:30 on  weekdays, excluding bank holidays, contact the Environment Agency’s National Customer Contact Centre (NCCC) on 
+03708 506 506. This is a “log and refer” service.  The incident reference may not be provided during this call.
+
+Between 17:31 and 07.59 on weekdays and between 00.00 and 24.00 on weekends and Bank Holidays, contact our NFRS Help Desk on
+0330 303 4424. 
+
+Enquiries which  have no service impact should be emailed to [floodwarningservices@environment-agency.gov.uk](floodwarningservices@environment-agency.gov.uk)
+
+We aim to respond to these enquiries within 5 working days.
+
+**What happens after a support call has been raised?**
+
+After a fault is logged you will be given an incident reference which you'll need to quote in further communications with the Environment Agency.
+
 
 # Is there anything wrong with this page?
 Contact [floodwarningservices@environment-agency.gov.uk](floodwarningservices@environment-agency.gov.uk)
