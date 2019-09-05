@@ -1,8 +1,8 @@
 # Overview
 This endpoint returns active warnings published by the Environment Agency. 
 
-# GET request 
-Test environment: TBC
+# API endpoints 
+Test: TBC
 
 Production: TBC
 
