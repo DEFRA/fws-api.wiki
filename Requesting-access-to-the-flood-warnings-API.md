@@ -1,4 +1,4 @@
-# Requesting access
+# Requesting access to the flood warnings API
 
 Only partners providing services for the Environment Agency will be given access to the flood warnings API. All other partners should use flood warning data available on [data.gov.uk](https://environment.data.gov.uk/flood-monitoring/doc/reference#flood-warnings'data.gov.uk 'flood warnings on data.gov.uk')
 
