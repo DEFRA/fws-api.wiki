@@ -64,12 +64,12 @@ Information describing the contents when fetching warnings
 | severity            | a description of the flooding severity                                                                                                               | String (50)     | flood alert, flood warning, severe flood warning, no longer in force                                                                                                                                                                                                                                                                                                       |
 
 
-# Changes from fwis.nfwc.ea.gov/xml ? 
-If you're currently consuming fwis.nfwc.ea.gov/xml these are the changes you'll need to be aware of when switching. 
+# If you're consuming fwis.nfwc.ea.gov/xml
+If you're currently consuming fwis.nfwc.ea.gov/xml, be aware of these changes when switching:
 
 | Element name in flood warnings API | Comments                                                                | Element used in fwis.nfwc.ea.gov/xml |
 |--------------------------|-------------------------------------------------------------------------|--------------------------------------|
-| situation                | The flood warnings api publishes English language only                            | rim_english                          |
+| situation                | The flood warnings API publishes English language only                            | rim_english                          |
 | taID                     | Does not feature in fwis.nfwc.ea.gov/xml                                | N/A                                  |
 | taCode                   | N/A                                                                     | fwacode                              |
 | taName                   | N/A                                                                     | description                          |
