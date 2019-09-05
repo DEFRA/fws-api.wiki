@@ -125,7 +125,7 @@ Between 08:00 and 17:30 on  weekdays, excluding bank holidays, contact the Envir
 Between 17:31 and 07.59 on weekdays and between 00.00 and 24.00 on weekends and Bank Holidays, contact our NFRS Help Desk on
 0330 303 4424. 
 
-Enquiries which  have no service impact should be emailed to [floodwarningservices@environment-agency.gov.uk](floodwarningservices@environment-agency.gov.uk)
+Enquiries which  have no service impact should be emailed to [floodwarningservices@environment-agency.gov.uk](mailto:floodwarningservices@environment-agency.gov.uk)
 
 We aim to respond to these enquiries within 5 working days.
 
@@ -135,7 +135,7 @@ After a fault is logged you will be given an incident reference which you'll nee
 
 
 # Is there anything wrong with this page?
-Contact [floodwarningservices@environment-agency.gov.uk](floodwarningservices@environment-agency.gov.uk)
+Contact [floodwarningservices@environment-agency.gov.uk](mailto:floodwarningservices@environment-agency.gov.uk)
 
 
 
