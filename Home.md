@@ -1,6 +1,8 @@
-The flood warnings api can be used by partners providing services for the Environment Agency. In this wiki you'll find information to:-
+The flood warnings API can be used by partners providing services for the Environment Agency.
 
-* Fetch warnings using the api
-* Requesting access to use the api
+Use this Wiki to find out how to:
+
+* request access to the API
+* use the API to get flood warning data
 
 
