@@ -2,7 +2,8 @@
 This endpoint returns active warnings published by the Environment Agency. 
 
 # GET request 
-Pre-production: TBC
+Test environment: TBC
+
 Production: TBC
 
 # Request headers
