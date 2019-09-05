@@ -7,11 +7,12 @@ Only partners providing services for the Environment Agency will be given access
 When requesting access you'll need to supply the following information, so make sure you have this to hand
 
 *Organisation name
-Contact name, phone number and email address of the person that will be using the API key
+*Contact information (name, phone number and email address of the person that will be using the API key)
+*Details of how you'll use the api
 
 **Requesting access**
-
-Send requests to [floodwarningservices@environment-agency.gov.uk](mailto:floodwarningservices@environment-agency.gov.uk)
+Send your organisation name, contact information and details of how you'll use the api to
+[floodwarningservices@environment-agency.gov.uk](mailto:floodwarningservices@environment-agency.gov.uk) 
 
 If you need to use    
 Flood warning data available on  should be used. 
