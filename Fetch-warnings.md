@@ -81,7 +81,7 @@ If you're currently consuming fwis.xml (ENT_7005 on FWFI) or fwis.nfwc.ea.gov/xm
 | lastModifiedDate         | Does not feature in fwis.xml or fwis.nfwc.ea.gov/xml                                | N/A                                  |
 | situationChanged         | N/A                                                                     | rim_changed                          |
 | severityChanged          | N/A                                                                     | severity_changed                     |
-| timeMessageReceived      | N/A                                                                     | timerasied                           |
+| timeMessageReceived      | N/A                                                                     | timeraised                           |
 | severityValue            | The mapping to warning severity has changed. See the data dictionary for details | severityvalue                        |
 
 Elements used in fwis.xml and fwis.nfwc.ea.gov/xml that are not used in the flood warnings API
