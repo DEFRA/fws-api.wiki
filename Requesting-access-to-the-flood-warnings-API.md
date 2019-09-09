@@ -12,7 +12,7 @@ To request access you need to provide:
 
 **How to request access**
 
-Send your organisation name, contact information and details of how you'll use the API to
+Send your organisation name, contact information, Environment Agency contact and details of how you'll use the API to
 [floodwarningservices@environment-agency.gov.uk](mailto:floodwarningservices@environment-agency.gov.uk) 
 
 **What happens next?**
