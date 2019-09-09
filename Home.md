@@ -9,6 +9,6 @@ Live flood warning information for England is available from the Environment Age
 
 The flood warnings API does not include geometry for the warning areas.  This is supplied as part of the Environment Agency's regular data update process, currently 4 times per year.  Users of the flood warning API will also require the data showing the geographic areas covered by the flood warning areas.
 
-Please email for more information.
+Please email [floodwarningservices@environment-agency.gov.uk](mailto:floodwarningservices@environment-agency.gov.uk) for more information.
 
 
