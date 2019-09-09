@@ -104,7 +104,7 @@ When something goes wrong, it's likely that one of these HTTP status codes will 
 
 **Before requesting support**
 
-* Check you're using the API key issued to you by the Environment Agency. If you don't have a key, you can [request one here](https://github.com/DEFRA/fws-api/wiki/Requesting-api-key "request flood warnings API key")
+* Check you're using the API key issued to you by the Environment Agency. If you don't have a key, you can [request one here](https://github.com/DEFRA/fws-api/wiki/Requesting-access-to-the-flood-warnings-API "request flood warnings API key")
 * Check your own IT infrastructure is not at fault, including internet availability
 * Have some way of recording the incident number given to you by the Environment Agency
 
