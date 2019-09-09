@@ -1,6 +1,8 @@
 # Overview
 This endpoint returns active warnings published by the Environment Agency. 
 
+Flood warning information can be retrieved from the API once per minute.  More frequent requests must not be made.
+
 
 # API endpoints 
 Test: TBC
