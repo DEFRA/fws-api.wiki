@@ -9,6 +9,13 @@ Live flood warning information for England is available from the Environment Age
 
 The flood warnings API does not include geometry for the warning areas.  This is supplied as part of the Environment Agency's regular data update process, currently 4 times per year.  Users of the flood warning API will also require the data showing the geographic areas covered by the flood warning areas.
 
+**Note:** Severity values issued from the Flood Warning System (FWS) are different to those used in current fwis.xml.  Values in the flood warnings API are aligned with those in FWS.  The new values are:-
+
+1: 	Flood Alert
+2: 	Flood Warning
+3: 	Severe Flood Warning 
+4: 	Warning No Longer in Force 
+
 Please email [floodwarningservices@environment-agency.gov.uk](mailto:floodwarningservices@environment-agency.gov.uk) for more information.
 
 
