@@ -5,9 +5,9 @@ Flood warning information can be retrieved from the API once per minute.  More f
 
 
 # API endpoints 
-Test: TBC
+Production: https://prdfws-agw.prd.defra.cloud
 
-Production: TBC
+Test: https://trafws-agw.aws.defra.cloud
 
 # Request headers
 
