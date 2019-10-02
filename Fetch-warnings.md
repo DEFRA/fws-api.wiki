@@ -122,14 +122,9 @@ When raising a support call, you'll need this information:
 
 **Raising a support call**
 
-To ensure the call is handled correctly you should state that the fault relates to the flood warnings API service.
+To ensure the call is handled correctly you should state that the fault relates to the flood warnings API service and contact our helpdesk on 0330 303 4424. 
 
-Between 08:00 and 17:30 on  weekdays, excluding bank holidays, contact the Environment Agency’s National Customer Contact Centre (NCCC) on 03708 506 506. This is a 'log and refer' service so the incident reference may not be provided during your call.
-
-Between 17:31 and 07.59 on weekdays, and between 00.00 and 24.00 on weekends and bank holidays, contact our helpdesk on
-0330 303 4424. 
-
-Enquiries which have no service impact should be emailed to [floodwarningservices@environment-agency.gov.uk](mailto:floodwarningservices@environment-agency.gov.uk)
+Enquiries which have no service impact should be emailed to [floodwarningservices@environment-agency.gov.uk](mailto:floodwarningservices@environment-agency.gov.uk).
 
 We aim to respond to these enquiries within 5 working days.
 
@@ -137,8 +132,6 @@ We aim to respond to these enquiries within 5 working days.
 **What happens after a support call has been raised?**
 
 When a fault is logged you'll be given an incident reference. You'll need this in any further communications with the Environment Agency.
-
-
 
 **Is there anything wrong with this page?**
 
