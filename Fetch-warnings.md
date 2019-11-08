@@ -7,7 +7,7 @@ This endpoint returns active warnings published by the Environment Agency.
 # API endpoints 
 Production: https://prdfws-agw.prd.defra.cloud 
 
-Test: https://trafws-agw.aws.defra.cloud
+Training: https://trafws-agw.aws.defra.cloud  (use this environment to test connections and flood warning scenarios).
 
 # Request headers
 
