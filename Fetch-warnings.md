@@ -19,8 +19,6 @@ Training: https://trafws-agw.aws.defra.cloud  (use this environment to test conn
 
 | Parameter name | Values                 | Description                                                                                                 |
 |----------------|------------------------|-------------------------------------------------------------------------------------------------------------|
-| Content-Type   | application/json       | returns warnings in JSON format                                                                             |
-| Content-Type   | application/xml        | returns warnings in XML  format                                                                             |
 | x-api-key      | Request your keys here | Authenticates access to the flood warnings api. We will provide separate keys for the production and test environment |
 
 # Example
